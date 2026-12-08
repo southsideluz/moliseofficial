@@ -1,0 +1,16 @@
+[
+    {
+        "username": "ssherri885",
+        "password_hash": "$2y$10$47urN0JPo9Jv9dTzKz7l9O.nDvaeFLEE1Jky3yvoeBEg5.WdqFaXG",
+        "remember_token": "b0f453929c970fea1f6dd24ee241c121eb9a5342b6d09f8bcaa58e18f03e4a42",
+        "reservations": [
+            {
+                "siteId": "mountain-cabin",
+                "checkIn": "2027-04-27",
+                "checkOut": "2027-04-29",
+                "guests": 2,
+                "id": "484338440eb2ab4dcada3bf6d99b5e9b"
+            }
+        ]
+    }
+]
